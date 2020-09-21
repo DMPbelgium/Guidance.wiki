@@ -8,7 +8,7 @@ First, request credentials for your software client via <info@dmponline.be>
 
 Via the Member API you can extract all the information from the database for plans within your DMPonline.be organisation. There is no access across research organisations.
 
-Each DMP is [expressed in schema.org](https://github.com/DMPbelgium/Guidance/wiki/JSONAPI-starting-point) and all details from the database are included:
+Each DMP is [expressed in schema.org](https://github.com/DMPbelgium/Guidance/wiki/Hierarchy-inside-the-DMP) and all details from the database are included:
 
 - plan details
 - users & roles
