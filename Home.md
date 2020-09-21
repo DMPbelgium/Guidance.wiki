@@ -1,1 +1,1 @@
-Welcome to the Guidance wiki!
+This wiki contains [Member API documentation](https://github.com/DMPbelgium/Guidance/wiki/DMPBelgium-Member-API-documentation)
