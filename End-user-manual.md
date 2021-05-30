@@ -35,8 +35,8 @@ The instructions below explain the main features of the DMPonline.be tool in mor
 
 #### 1. Signing in
 
-- Go to [https://dmponline.be](https://dmponline.be) and click on the name of `your institution`.
-- You may be directed to your institutions single sign-on page first, in which case you have to enter your credentials.
+- Go to [https://dmponline.be](https://dmponline.be) and click on the name of `your institution`or select `Sign in with ORCID`
+- You may be directed to your institution's single sign-on page first, in which case you have to enter your credentials.
 - Once signed in, you are taken to the *My dashboard* landing page.
 - From there, you can
   - create plans
@@ -47,7 +47,7 @@ The instructions below explain the main features of the DMPonline.be tool in mor
 
 #### 2. Creating a new plan
 
-To create a new DMP, click *Create plan* in the top menu bar or the button on the *My dashboard* page. Creating a new plan is only possible when you sign in with an institutional account. Guest users, signing in through their ORCID account, can work on plans that have been [shared](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#4-sharing-a-plan) with them.
+To create a new DMP, click *Create plan* in the top menu bar or the button on the *My dashboard* page. Creating a new plan is only possible when you sign in with an institutional account, or - when signing in via ORCID - if you are affiliated with a DMPonline.be member institution. Guest users (i.e. users not affiliated with a member institution) signing in through their ORCID account can work on plans that have been [shared](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#4-sharing-a-plan) with them.
 
 The tool will then take you through a **wizard** to determine which DMP template it needs to show you:
 
