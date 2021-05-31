@@ -7,14 +7,11 @@
 
 Guidance is a good way to provide recommendations, links to institutional online resources, support services, contact details for staff or helpdesk etc. There are different levels of guidance to help users answer questions.
 
-*Note* that all themed guidance in dmponline.be is visible for all institutional users.  
 *Note* that themed guidance can be selected in the `Project Details` tab when a plan is being created **and** at any later time when editing the plan. See also: [Editing a plan](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#3-editing-a-plan).
 
-**Question-specific guidance** pertains to specific question in specific template. It is automatically displayed next to the question and usually pertains to same entity as template. Will appear under "Guidance" in a tab labeled with the abbreviated name of the organisation that owns the template.
+**Question-specific guidance** pertains to a specific question in specific template. It is automatically displayed next to the question and usually pertains to same entity as template. Will appear under "Guidance" in a tab labeled with the abbreviated name of the organisation that owns the template.
 
-**Themed guidance from organisation** applies across templates and pertains to an organisation as a whole. Will appear under "Guidance" in a tab labeled with the abbreviated name of the organisation, but needs to be opened by clicking the '\+' sign.
-
-**Themed guidance for guidance group** or guidance from other sources, applies across templates but pertains to a subset within the organisation. Will appear under "Guidance" in a tab labeled with the name of the guidance group, and needs to be opened by clicking the '\+' sign.
+**Themed guidance** applies across templates but pertains to (a subset within) the organisation. Will appear under "Guidance" in a tab labeled with the name of the guidance group, and needs to be opened by clicking the '\+' sign.
 
 ---------------------------------------
 ### Question-specific guidance

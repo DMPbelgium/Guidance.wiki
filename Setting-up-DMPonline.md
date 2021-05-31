@@ -18,6 +18,7 @@ To customise DMPonline, contact persons of the DMP Belgium consortium can get ad
 * **Usage** provides statistics on the number of users and plans created per month by users in your organisation
 
 ![Example of admin menu](https://github.com/DMPbelgium/Guidance/blob/master/images/admin-menu.png)
+
 Only users with organisation admin rights can access the admin menu!
 -----------------------
 

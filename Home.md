@@ -1,6 +1,6 @@
 Welcome to the DMPonline.be wiki!
 
- These wiki pages have been created by the Ghent University Data Stewards and are licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The section for organisational administrators is based on other original sources. See attribution in that section.
+ These wiki pages have been created by the Ghent University Data Stewards and are licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The section for organisation administrators is based on other original sources. See attribution in that section.
 
 This wiki contains information about DMPonline version of the software
  [Member API documentation](https://github.com/DMPbelgium/Guidance/wiki/DMPBelgium-Member-API-documentation)
@@ -17,7 +17,7 @@ This wiki also contains the draft manuals for the DMProadmap version of the soft
 
  [How the tool works](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#how-the-tool-works)
 
- ## [Help for organisational administrators](https://github.com/DMPbelgium/Guidance/wiki/Help-for-organisational-admins)
+ ## [Help for organisation administrators](https://github.com/DMPbelgium/Guidance/wiki/Help-for-organisational-admins)
 
  [Manage your organisation in DMPonline.be](https://github.com/DMPbelgium/Guidance/wiki/Setting-up-DMPonline)
 

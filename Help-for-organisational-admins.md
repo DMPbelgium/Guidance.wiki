@@ -1,8 +1,8 @@
-Credits: This guidance for organisational admins has been adapted from:
+Credits: This guidance for organisation admins has been adapted from:
 - DMPonline help for administrators by DCC which is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). Original on [https://github.com/DigitalCurationCentre/roadmap/wiki](https://github.com/DigitalCurationCentre/roadmap/wiki)
 - CustomizingDMPonline by Myriam Mertens which is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). Original on [https://github.com/DMPbelgium/Guidance/blob/master/CustomizingDMPonline.pdf](https://github.com/DMPbelgium/Guidance/blob/master/CustomizingDMPonline.pdf)
 
-**Organisational admins should try out new setups in the preview environment first.**
+**organisation admins should try out new setups in the preview environment first.**
 
 > When the new version of DMPonline is 'moved to production', you will be able to experiment in <https://preview.dmponline.be> without bothering end users and when ready, enter your customisations in the production site <https://dmponline.be>
 

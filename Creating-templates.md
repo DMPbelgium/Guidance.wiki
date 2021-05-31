@@ -15,7 +15,7 @@
 ### Introduction
 
 Institutions can have their own DMP templates, e.g. for researchers not required to write a DMP for a funder.
-Multiple templates per institution is also possible, e.g. different templates for different groups (faculties, research groups, PhD students...).
+Multiple templates per institution are also possible, e.g. different templates for different groups (faculties, research groups, PhD students...).
 
 You can add one or more templates in DMPonline. Your template will be displayed to users in your oganisation when no funder template applies. If you want to ask questions in addition to funder requirements, use the option to ‘Customise funder templates’. This allows you to add section(s) with questions from your organisation.
 
@@ -49,9 +49,9 @@ Steps to follow
 
 More info: DCC, [Customising DMPonline for your institution: five steps to follow](http://www.dcc.ac.uk/sites/default/files/documents/tools/dmpOnline/DMPonline-customisation-guidelines.pdf)
 
-**Organisational admins should try out new setups in the preview environment first.**
+**organisation admins should try out new setups in the preview environment first.**
 
-> When the new version of DMPonline is 'moved to production', you will be able to experiment in <https://preview.dmponline.be> without bothering end users and when ready, enter your customisations in the production site <https://dmponline.be>
+> Experiment in <https://preview.dmponline.be> without bothering end users and when ready, enter your customisations in the production site <https://dmponline.be>
 
 -----------------------------
 
@@ -112,7 +112,7 @@ After creating a section, you will see a button on the lower right to "Add quest
 * Select the answer format (e.g., free text, radio buttons, check boxes with predefined options, etc)
 * Provide a default answer (this will pre-populate the answer field for your users)
 * Provide an example answer (this will display below the answer box)
-* Provide additional guidance text and links (these will appear in the right-hand panel beside each question)
+* Provide additional question specific guidance text and links (these will appear in the right-hand panel beside each question)
 * Select one or more themes
 
 If you wish to use conditional questions, please consult the instructions on [conditional questions](https://github.com/DMPbelgium/Guidance/wiki/conditional-questions) first.
