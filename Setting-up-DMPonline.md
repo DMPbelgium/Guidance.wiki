@@ -20,6 +20,7 @@ To customise DMPonline, contact persons of the DMP Belgium consortium can get ad
 ![Example of admin menu](https://github.com/DMPbelgium/Guidance/blob/master/images/admin-menu.png)
 
 Only users with organisation admin rights can access the admin menu!
+
 -----------------------
 
 ### Granting administrator privileges

@@ -49,7 +49,7 @@ Steps to follow
 
 More info: DCC, [Customising DMPonline for your institution: five steps to follow](http://www.dcc.ac.uk/sites/default/files/documents/tools/dmpOnline/DMPonline-customisation-guidelines.pdf)
 
-**organisation admins should try out new setups in the preview environment first.**
+**Organisation admins should try out new setups in the preview environment first.**
 
 > Experiment in <https://preview.dmponline.be> without bothering end users and when ready, enter your customisations in the production site <https://dmponline.be>
 
