@@ -136,3 +136,6 @@ Click "View all templates" to return to the main Templates list. Select "Publish
 Once you have published a template, this will remain active and visible to end users until you unpublish it. If you want to make changes, you can edit the existing template at any time. This will create a secondary unpublished version, but your original will remain active. When you are ready to publish the changes, the new version will replace the earlier one. Users will always be provided with the latest published version of your template.
 
 If you want to create a second template similar to another, you can "copy" template to generate a clone to edit rather than starting again from scratch.
+
+**WARNING: Do not edit an unpublished template that was previously published.** 
+This has an impact on plans that were based on this template. Always create a copy based on the original unpublished template (that was previously published) to make modifications. 
