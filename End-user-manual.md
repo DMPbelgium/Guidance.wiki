@@ -153,7 +153,7 @@ To go to your profile page, click 'Your account name' in the top right corner of
 
 On your profile page, click *Create or connect to your ORCID* in the ORCID identifier field. This will redirect you to the ORCID website. There you can sign in to link to your ORCID iD or, if you don't have one yet, register for an ORCID account.
 
-Linking your DMPonline.be account to your ORCID iD allows you to sign into the planning tool via your ORCID credentials in addition to signing in via your UGent username and password.
+Linking your DMPonline.be account to your ORCID iD allows you to sign into the planning tool via your ORCID credentials in addition to signing in via your institutional username and password, if an institutional login is available for you.
 
 It also enables you to link multiple accounts. You may have more than one account in DMPonline.be if you have more than one institutional affiliation, for example, or if your email address changes. If your different accounts are linked to your ORCID iD and you sign into DMPonline.be with ORCID, you can easily switch between accounts and select the one you wish to use.
 
