@@ -115,9 +115,15 @@ To actively give access to your plan, there are 3 roles/permission levels:
 - Users with *editor* access can in addition contribute to the plan.
 - *Co-owners* can also contribute to the plan, but additionally can edit the plan details and control access to the plan. All owners of the plan are mentioned as creators when you download project details of the DMP.
 
+For every collaborator, you can indicate their contribution role in the research project as well. The tool discriminates 3 contribution types:
+- Principal Investigator: conducting the research and investigation process. 
+- Data Manager: actively work on data, and maintain research data for initial use and later re-use.
+- Project Administrator: responsible for management and coordination of the research activity planning and execution.
+
 To give someone else access to your plan, simply
 - enter the email address which they (would) use to log in to DMPonline.be
-- choose a role/permission level
+- choose a role/permission level (mandatory)
+- indicate the contribution role in the project (if any)
 - and click the *Submit* button.
 
 The person in question will then receive a notification email with a link to access your plan. Make sure to check the spam folder if you do not receive the notification. Collaborators will see the plan displayed in their *Dashboard* next time they log in to DMPonline.be.
