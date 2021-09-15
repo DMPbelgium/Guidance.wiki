@@ -132,7 +132,7 @@ Any co-owners you add via the 'Share tab' will appear as *creator* in the plan d
 
 ![Share plan](https://github.com/DMPbelgium/Guidance/blob/master/images/share-plan.png)
 
-![Add collaborator](https://github.com/DMPbelgium/Guidance/blob/master/images/share-manage-collaborators.png)
+![Add collaborator](https://github.com/DMPbelgium/Guidance/blob/master/images/share-manage-collaborators.PNG)
 
 
 #### 5. Exporting a plan
