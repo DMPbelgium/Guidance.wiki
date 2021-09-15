@@ -93,10 +93,13 @@ A progress indicator shows how many questions you have answered. A minimum of 50
 
 ##### GDPR and DPIA
 
-On the **GDPR** tab, you have to indicate whether or not you will process personal data in your research.
-If your institution has enabled this functionality, you will be presented with a series of  GDPR questions that you must answer in order to internally register your activities with regard to the processing of personal data (as required by the privacy legislation).
+The **GDPR** tab, is not part of the DMP template as such, but is included here to provide information on the registration of any processing of personal data in your research, and if enabled by your institution, to register such processing activities. 
 
-On the **DPIA** tab, you have to indicate whether or not your project involves high risk processing of personal information. If so, you are presented with a series of questions that allow you to further estimate and document the risks.
+Compliance with the General Data Protection Regulation (GDPR) includes registering your personal data processing activities. Personal data processing activities should be recorded before the start of data collection, and this record should be kept up to date during research. Moreover, you should conduct your research in accordance with the requirements and safeguards documented in this record.
+
+The **DPIA** tab is also not part of the DMP template as such, but is included here to provide information on the performance of a Data Protection Impact Assessment (DPIA), and if enabled by your institution, to perform such an impact assessment. 
+
+If the personal data processing planned in your research constitutes a probable high risk, a Data Protection Impact Assessment (DPIA) must be performed to further identify the privacy risks related to the processing.
 
 #### 4. Sharing a plan
 
@@ -115,7 +118,7 @@ To actively give access to your plan, there are 3 roles/permission levels:
 - Users with *editor* access can in addition contribute to the plan.
 - *Co-owners* can also contribute to the plan, but additionally can edit the plan details and control access to the plan. All owners of the plan are mentioned as creators when you download project details of the DMP.
 
-For every collaborator, you can indicate their contribution role in the research project as well. The tool discriminates 3 contribution types:
+For every collaborator, you can indicate their contribution role in the research project as well. The tool distinguishes 3 contribution types:
 - Principal Investigator: conducting the research and investigation process. 
 - Data Manager: actively work on data, and maintain research data for initial use and later re-use.
 - Project Administrator: responsible for management and coordination of the research activity planning and execution.
