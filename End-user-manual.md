@@ -24,6 +24,8 @@ Templates and guidance can be associated with an institution as a whole, with a 
 ### How the tool works
 
 <!-- comment: this is where you add a link to a video tutorial when available -->
+This video shows the main features of DMPonline.be: [DMPonline.be: how to use it](https://www.youtube.com/watch?v=5U9_DDdBzYk)
+
 The instructions below explain the main features of the DMPonline.be tool in more detail.
 * [Signing in](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#1-signing-in)
 * [Creating a new plan](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#2-creating-a-new-plan)
