@@ -17,6 +17,8 @@ This wiki also contains the draft manuals for the DMProadmap version of the soft
 
  [How the tool works](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#how-the-tool-works)
 
+ [When and how to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in)
+
  ## [Help for organisation administrators](https://github.com/DMPbelgium/Guidance/wiki/Help-for-organisational-admins)
 
  [Manage your organisation in DMPonline.be](https://github.com/DMPbelgium/Guidance/wiki/Setting-up-DMPonline)
