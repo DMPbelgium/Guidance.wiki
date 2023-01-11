@@ -17,7 +17,7 @@ ORCID is a non-profit organisation that issues persistent identifiers (“Open R
 
 For more general information, also see the [ORCID webpage](https://orcid.org/).
 
-![Login routes](https://github.com/DMPbelgium/Guidance/blob/master/images/homepage-signin-routes.png)
+![Login routes](https://github.com/DMPbelgium/Guidance/blob/master/images/homepage-signin-routes.PNG)
 
 Which login route to follow in DMPonline.be depends on the situation and your institutional affiliation.
 
@@ -59,28 +59,28 @@ For example, this is the case when:
 
 First you need an ORCID iD. If you don’t have an ORCID iD yet, go to https://orcid.org and click “Sign in/register” in the upper right corner of the page. On the ORCID sign-in page, select “Register now” and complete the registration process to create an ORCID iD and account.
 
-![ORCID Login](https://github.com/DMPbelgium/Guidance/blob/master/images/orcid-signin.png)
+![ORCID Login](https://github.com/DMPbelgium/Guidance/blob/master/images/orcid-signin.PNG)
 
 
 Make sure that your **email and notification preferences in your ORCID account are set to “visible” to at least “trusted parties”**, so that DMPonline.be has permission to read the primary email address in your ORCID account:
 
 **Step 1**: Go to your account and click the pencil icon next to 'Emails'.
 
-![ORCID email settings](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-emailsettings.jpg)
+![ORCID email settings](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-emailsettings.JPG)
 
 **Step 2**: Set the visibility of your primary email address to at least “trusted parties” by clicking the key symbol (if visibility is set to “only me”, you will not be able to sign into DMPonline.be via ORCID).
 
-![ORCID email visibility](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-email-visibility.jpg)
+![ORCID email visibility](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-email-visibility.JPG)
 
 **Step 3**: Remember to save changes.
 
-![ORCID save changes](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-save-changes.jpg)
+![ORCID save changes](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-save-changes.JPG)
 
 
 - If you want to use ORCID to sign in as a regular user with full user rights in DMPonline.be, make sure that the primary email address in your ORCID account is a valid institutional email address from a DMPonline.be partner institution.
 - Go to https://dmponline.be and click “Sign in with ORCID”. This will take you to the ORCID sign-in page.
 
-![signin ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/homepage-signin-orcid.png)
+![signin ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/homepage-signin-orcid.PNG)
 
 On the ORCID sign-in page, select one of the options to sign in, e.g. with your ORCID credentials or through your institution.
 
@@ -119,8 +119,8 @@ To link an existing account in DMPonline.be to your ORCID iD, sign in with that 
 
 On your profile page, go to the “ORCID” field and click “Create or connect your ORCID iD”. This will take you to the ORCID sign-in page.
 
-![Edit profile](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-noorcid.png)
+![Edit profile](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-noorcid.PNG)
 
 Log in on the ORCID sign-in page. Next you will see a message that your DMPonline.be account is now linked to your ORCID iD.
 
-![Edit profile ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-orcid.png)
+![Edit profile ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-orcid.PNG)
