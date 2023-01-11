@@ -22,3 +22,49 @@ The themes used in the tool hosted by DCC were reduced from 29 to 14 in 2017 fol
 | ROLES & RESPONSIBILITIES | <ul><li>Outline the roles and responsibilities for all activities, e.g., data capture, metadata production, data quality, storage and backup, data archiving & data sharing. Individuals should be named where possible. </li><li>For collaborative projects you should explain the coordination of data management responsibilities across partners. </li><li>See UK Data Service guidance on [data management roles and responsibilities](https://www.ukdataservice.ac.uk/manage-data/plan/roles-and-responsibilities) or DataONE Best Practices: [Define roles and assign responsibilities for data management](https://www.dataone.org/best-practices/define-roles-and-assign-responsibilities-data-management). </li></ul>
 | BUDGET | <ul><li>Carefully consider and justify any resources needed to deliver the plan.  These may include storage costs, hardware, staff time, costs of preparing data for deposit and repository charges.</li><li>Outline any relevant technical expertise, support and training that is likely to be required and how it will be acquired. </li><li>If you are not depositing in a data repository, ensure you have appropriate resources and systems in place to share and preserve the data. See UK Data Service guidance on [costing data management](https://www.ukdataservice.ac.uk/manage-data/plan/costing). </li></ul>
 | RELATED POLICIES | <ul><li>Consider whether there are any existing procedures that you can base your approach on. If your group/department has local guidelines that you work to, point to them here. </li><li>List any other relevant funder, institutional, departmental or group policies on data management, data sharing and data security. </li></ul> |
+
+# DMPonline.be instance of dmproadmap
+
+If we decide to align the themes in our instance of dmproadmap more closely with those of the DCC/UC3 instance, what could the mapping table look like?
+
+## Proposed mapping table
+
+|old theme dmponline.be| new theme dmproadmap (consistent with DCC/UC3 instances)| explanation of changes| 
+|--|--|--|
+|Confidentiality|none|theme deleted - concept rolled into Ethics & privacy|
+|Data Capture Methods|Data collection|theme retained - name changed|
+|Data Description|Data description|theme retained | 
+|Data Format|theme retained|theme retained|
+|Data Quality|none|theme deleted - concept rolled into Data collection| 
+|Data Repository|Data repository|theme retained| 
+|Data Security|none|theme deleted - concept rolled into Storage & security|
+|Data Selection|none|theme deleted - concept rolled into Preservation| 
+|Data Type|none|theme deleted - concept rolled into Data description| 
+|Data Volumes|Data volume| theme retained - name changed| 
+|Discovery by Users|none|theme deleted - concept rolled into Metadata & documentation| 
+|Documentation|none|theme deleted - concept rolled into Metadata & documentation| 
+|Ethical Issues|none| theme deleted - concept rolled into Ethics & privacy| 
+|Ethics and Confidentiality|Ethics & privacy|theme retained - name changed| 
+|Existing Data|none|theme deleted - concept rolled into Data description| 
+|Expected Reuse|none|theme deleted - concept rolled into Data sharing|
+|ID|none|theme deleted|
+|IPR Ownership and Licensing|Intellectual Property Rights|theme retained - name changed| 
+|Managed Access Procedures|none|theme deleted - concept rolled into Data sharing| 
+|Metadata|Metadata & documentation|theme retained - name changed| 
+|Method for Data Sharing|Data Sharing|theme retained - name changed| 
+|Period of Preservation|none|theme deleted - concept rolled into Preservation| 
+|PI/Researcher|none|theme deleted| 
+|Preservation Plan|Preservation|theme retained - name changed| 
+|Project Description|none|theme deleted| 
+|Project Name|none|theme deleted| 
+|Related Policies|Related policies |theme retained| 
+|Relationship to Existing Data|none|theme deleted - concept rolled into Data description|
+|Resourcing|Budget| theme retained - name changed| 
+|Responsibilities|Roles & responsibilities|theme retained - name changed| 
+|Restrictions on Sharing|none|theme deleted - concept rolled into Data sharing| 
+|Storage and Backup|Storage & security|theme retained - name changed| 
+|Timeframe for Data Sharing|none|theme deleted - concept rolled into Data sharing| 
+
+## Note
+! Even if we don't align with the themes in the DCC/UC3 instances of dmproadmap, there is an anomaly that needs to be resolved: the three existing themes  "Ethical issues", "Confidentiality", and "Ethics and Confidentiality" should be merged. 
+

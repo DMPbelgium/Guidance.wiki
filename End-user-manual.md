@@ -24,6 +24,10 @@ Templates and guidance can be associated with an institution as a whole, with a 
 ### How the tool works
 
 <!-- comment: this is where you add a link to a video tutorial when available -->
+This video on YouTube shows the main features of DMPonline.be: [DMPonline.be: how to use it](https://www.youtube.com/watch?v=5U9_DDdBzYk)
+
+[![DMPonline.be: how to use it](https://github.com/DMPbelgium/Guidance/blob/master/images/youtube-tutorial_DMPonline-be-how-to-use-it.png)](http://www.youtube.com/watch?v=5U9_DDdBzYk "DMPonline.be: how to use it")
+
 The instructions below explain the main features of the DMPonline.be tool in more detail.
 * [Signing in](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#1-signing-in)
 * [Creating a new plan](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#2-creating-a-new-plan)
@@ -93,10 +97,13 @@ A progress indicator shows how many questions you have answered. A minimum of 50
 
 ##### GDPR and DPIA
 
-On the **GDPR** tab, you have to indicate whether or not you will process personal data in your research.
-If your institution has enabled this functionality, you will be presented with a series of  GDPR questions that you must answer in order to internally register your activities with regard to the processing of personal data (as required by the privacy legislation).
+The **GDPR** tab, is not part of the DMP template as such, but is included here to provide information on the registration of any processing of personal data in your research, and if enabled by your institution, to register such processing activities. 
 
-On the **DPIA** tab, you have to indicate whether or not your project involves high risk processing of personal information. If so, you are presented with a series of questions that allow you to further estimate and document the risks.
+Compliance with the General Data Protection Regulation (GDPR) includes registering your personal data processing activities. Personal data processing activities should be recorded before the start of data collection, and this record should be kept up to date during research. Moreover, you should conduct your research in accordance with the requirements and safeguards documented in this record.
+
+The **DPIA** tab is also not part of the DMP template as such, but is included here to provide information on the performance of a Data Protection Impact Assessment (DPIA), and if enabled by your institution, to perform such an impact assessment. 
+
+If the personal data processing planned in your research constitutes a probable high risk, a Data Protection Impact Assessment (DPIA) must be performed to further identify the privacy risks related to the processing.
 
 #### 4. Sharing a plan
 
@@ -115,9 +122,16 @@ To actively give access to your plan, there are 3 roles/permission levels:
 - Users with *editor* access can in addition contribute to the plan.
 - *Co-owners* can also contribute to the plan, but additionally can edit the plan details and control access to the plan. All owners of the plan are mentioned as creators when you download project details of the DMP.
 
+For every collaborator, you can indicate their contribution role in the research project as well. The tool distinguishes 4 contribution types:
+- Principal Investigator: conducting the research and investigation process. 
+- Data Manager: actively work on data, and maintain research data for initial use and later re-use.
+- Project Administrator: responsible for management and coordination of the research activity planning and execution.
+- Other
+
 To give someone else access to your plan, simply
 - enter the email address which they (would) use to log in to DMPonline.be
-- choose a role/permission level
+- choose a role/permission level (mandatory)
+- indicate the contribution role in the project (if any)
 - and click the *Submit* button.
 
 The person in question will then receive a notification email with a link to access your plan. Make sure to check the spam folder if you do not receive the notification. Collaborators will see the plan displayed in their *Dashboard* next time they log in to DMPonline.be.
@@ -125,6 +139,8 @@ The person in question will then receive a notification email with a link to acc
 Any co-owners you add via the 'Share tab' will appear as *creator* in the plan details when exporting a plan.
 
 ![Share plan](https://github.com/DMPbelgium/Guidance/blob/master/images/share-plan.png)
+
+![Add collaborator](https://github.com/DMPbelgium/Guidance/blob/master/images/share-manage-collaborators.PNG)
 
 
 #### 5. Exporting a plan
@@ -147,7 +163,7 @@ To go to your profile page, click 'Your account name' in the top right corner of
 
 On your profile page, click *Create or connect to your ORCID* in the ORCID identifier field. This will redirect you to the ORCID website. There you can sign in to link to your ORCID iD or, if you don't have one yet, register for an ORCID account.
 
-Linking your DMPonline.be account to your ORCID iD allows you to sign into the planning tool via your ORCID credentials in addition to signing in via your UGent username and password.
+Linking your DMPonline.be account to your ORCID iD allows you to sign into the planning tool via your ORCID credentials in addition to signing in via your institutional username and password, if an institutional login is available for you.
 
 It also enables you to link multiple accounts. You may have more than one account in DMPonline.be if you have more than one institutional affiliation, for example, or if your email address changes. If your different accounts are linked to your ORCID iD and you sign into DMPonline.be with ORCID, you can easily switch between accounts and select the one you wish to use.
 
