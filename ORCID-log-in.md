@@ -1,7 +1,10 @@
 ### Index
-* [Question-specific guidance](https://github.com/DMPbelgium/Guidance/wiki/Creating-guidance#question-specific-guidance)
-* [Themed guidance](https://github.com/DMPbelgium/Guidance/wiki/Creating-guidance#themed-guidance)
-* [Two login routes in DMPonline.be](https://github.com/DMPbelgium/Guidance/wiki/Creating-guidance#two-login-routes)
+* [Two login routes in DMPonline.be](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#two-login-routes-in-dmponlinebe)
+* [When to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#when-to-sign-in-via-orcid)
+* [How to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#how-to-sign-in-via-orcid)
+* [How to draft a plan when signing in via ORCID as a guest user](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#how-to-draft-a-plan-when-signing-in-via-orcid-as-a-guest-user)
+* [Linking an existing account to your ORCID iD](ttps://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#linking-an-existing-account-to-your-orcid-id)
+
 ---------------
 ### Two login routes in DMPonline.be
 
@@ -16,59 +19,108 @@ For more general information, also see the [ORCID webpage](https://orcid.org/).
 
 ![Login routes](https://github.com/DMPbelgium/Guidance/blob/master/images/homepage-signin-routes.png)
 
-ed guidance can be selected in the `Project Details` tab when a plan is being created **and** at any later time when editing the plan. See also: [Editing a plan](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual#3-editing-a-plan).
-
-**Question-specific guidance** pertains to a specific question in specific template. It is automatically displayed next to the question and usually pertains to same entity as template. Will appear under "Guidance" in a tab labeled with the abbreviated name of the organisation that owns the template.
-
-**Themed guidance** applies across templates but pertains to (a subset within) the organisation. Will appear under "Guidance" in a tab labeled with the name of the guidance group, and needs to be opened by clicking the '\+' sign.
+Which login route to follow in DMPonline.be depends on the situation and your institutional affiliation.
 
 ---------------------------------------
-### Question-specific guidance
+### When to sign in via ORCID
 
-Guidance can be provided for a specific question. If you create your own template, you can add guidance to accompany each question as you create the template.
+The ORCID login route can be used by regular users as well as guest users of DMPonline.be, but these two groups may have different reasons to do so.
 
-![Template guidance](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/template-guidance.PNG)
+#### Regular vs. guest users
 
--------------------------------
-### Themed guidance
+To be a regular user with full user rights in DMPonline.be, you need a valid email address from a partner institution listed on the DMPonline.be homepage.
 
-In DMPonline themes are available that represent the most common topics addressed in data management plans (e.g., Data format, Metadata & documentation, Data repository). See the [Themes page](https://github.com/DMPbelgium/Guidance/wiki/Themes) for an overview. Themes work like tags to associate questions and guidance.
+You are a guest user if you don’t have a valid email address (yet) from a DMPonline.be partner institution. In this case, you can still sign in, but you will have fewer user rights:
 
-Questions within a template can be tagged with one or more themes (see the inventory of Funder template themes). Administrators can then create guidance by theme to apply their advice over all templates at once. This alleviates the need to update guidance each time a new version of a template is released.
+    As a guest you will not be able to create new plans yourself. However, you can view any plans that regular users from a DMPonline.be partner institution have shared with you, and - depending on the permission level granted - also edit these plans and give others access to them.
 
-For example, most funder templates include a question about data sharing. In the screenshot below, the Glasgow guidance with the theme "Data sharing" would appear next to every question across all templates tagged with this theme.
+#### If you are a guest user
 
-![Data sharing](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/data-sharing.PNG)
+Sometimes you don’t have a valid email address (yet), but still want to access the planning tool.
 
-There are 3 basic steps to creating themed guidance from the *Guidance* admin menu:
+    For example, this may be the case when:
 
-1. Create a guidance group
-2. Create guidance
-3. Publish the guidance
+        You have to write a DMP as part of a funding application to conduct research in a host institution that is a DMPonline.be partner.
+        You are collaborating with a researcher in a DMPonline.be partner institution and want to work on a DMP together.
 
-#### 1. Create a guidance group
+Without a valid email address from a DMPonline.be partner institution, the ORCID route is the only way to sign into DMPonline.be.
 
-Go to the *Guidance* admin menu and click to *Create a guidance group* (if needed). You will already have a default guidance group for your organisation; it is optional to create additional groups or subgroups, for example, for a specific department.
+#### If you have a valid email address from a DMPonline.be partner institution
 
-Enter a name: this will be used in the tabs on the front-end to explain where the guidance has come from. If you are creating guidance for a sub-group (i.e. a department, research group or other entity which doesn't apply to all users from your organisation) check the box for sub-group. Guidance groups need to be published for guidance to be displayed to end users.
+Even if you are a regular user with a valid email address from a partner institution, you may sometimes want or even have to sign into DMPonline.be via ORCID.
 
-![Create guidance group](https://github.com/DMPbelgium/Guidance/blob/master/images/create-guidance-group.png)
+For example, this is the case when:
 
-#### 2. Create guidance
+  - Your institution is a partner institution, but is not listed under "sign in with your institutional account" on the DMPonline.be homepage (because it does not participate in the Belnet R&E Federation). In this case, logging into DMPonline.be via ORCID is your only option.
+  - You have multiple, linked accounts in DMPonline.be. A separate user account is created in DMPonline.be for each email address used. So if you have used more than one email address to sign in (e.g. because you are affiliated with more than one partner institution, you have moved to a new institution, or because your institution has more than one/a new email domain) or if someone has shared a plan with you via a different email address than the one you currently use or have previously used to sign in, you will have multiple accounts in the tool. If your different accounts in DMPonline.be are linked to your ORCID iD, *using the ORCID login route allows you to easily switch between those accounts* to access the plans associated with each separate account.
 
-From the *Guidance* admin menu, click to *Create guidance* and fill in the form below. Enter your guidance in the text box and choose one or more themes. Your guidance will display to end users whenever a question in a funder or institutional template is tagged with the corresponding theme(s). Select the guidance group to which this guidance pertains and check the box to publish it when you are ready to go live.
+---------------------------------------
+### How to sign in via ORCID
 
-![Create guidance](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/create-guidance.PNG)
+First you need an ORCID iD. If you don’t have an ORCID iD yet, go to https://orcid.org and click “Sign in/register” in the upper right corner of the page. On the ORCID sign-in page, select “Register now” and complete the registration process to create an ORCID iD and account.
 
-#### 3. Publish guidance
-
-You can publish and unpublish individual pieces of guidance and entire guidance groups. This gives you the flexibility to draft and edit guidance before making it public.
-
-Guidance for your organisation will be presented to users whenever they have selected your organisation from
-the dropdown list in the ‘create plan’ wizard. Users can choose to switch on/off guidance and change selections to add other institutions or guidance groups via the "Project details" page as they draft their plan.
-
-![Plan guidance](https://github.com/DigitalCurationCentre/roadmap/blob/master/doc/Plan-guidance.PNG)
+![ORCID Login](https://github.com/DMPbelgium/Guidance/blob/master/images/orcid-signin.png)
 
 
+Make sure that your **email and notification preferences in your ORCID account are set to “visible” to at least “trusted parties”**, so that DMPonline.be has permission to read the primary email address in your ORCID account:
 
----------------------------
+**Step 1**: Go to your account and click the pencil icon next to 'Emails'.
+
+![ORCID email settings](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-emailsettings.jpg)
+
+**Step 2**: Set the visibility of your primary email address to at least “trusted parties” by clicking the key symbol (if visibility is set to “only me”, you will not be able to sign into DMPonline.be via ORCID).
+
+![ORCID email visibility](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-email-visibility.jpg)
+
+**Step 3**: Remember to save changes.
+
+![ORCID save changes](https://github.com/DMPbelgium/Guidance/blob/master/images/ORCID-save-changes.jpg)
+
+
+- If you want to use ORCID to sign in as a regular user with full user rights in DMPonline.be, make sure that the primary email address in your ORCID account is a valid institutional email address from a DMPonline.be partner institution.
+- Go to https://dmponline.be and click “Sign in with ORCID”. This will take you to the ORCID sign-in page.
+
+![signin ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/homepage-signin-orcid.png)
+
+On the ORCID sign-in page, select one of the options to sign in, e.g. with your ORCID credentials or through your institution.
+
+---------------------------------------
+### How to draft a plan when signing in via ORCID as a guest user
+
+If you don’t have a valid email address (yet) from a DMPonline.be partner institution, you can only sign into DMPonline.be as a guest user, via the ORCID route. Note that as a guest user, you will not be able to create new DMPs or GDPR records yourself.
+
+However, there is a workaround enabling you to work on a DMP or GDPR record even as a guest user:
+
+  - Find a regular user from a DMPonline.be partner institution. This could be your supervisor or your collaborator at this partner institution.
+  - Ask this regular user to initiate a DMP or GDPR record in DMPonline.be on your behalf, and then invite you to the plan/record as a collaborator with edit permission by entering your email address (more detailed instructions for [creating and sharing a plan](https://github.com/DMPbelgium/Guidance/wiki/End-user-manual.md) are available).
+
+![share plan](https://github.com/DMPbelgium/Guidance/blob/master/images/share-plan.png)
+
+---------------------------------------
+### Linking an existing account to your ORCID iD
+
+#### Why
+
+It is useful to link your existing account(s) in DMPonline.be to your ORCID iD, to enable the ORCID login for that account and especially if you (will) have more than one account in DMPonline.be (because you have used different email addresses to sign in, or because someone has shared a plan with you via a different email address than the one you currently use or have previously used to sign in).
+
+By linking your different accounts to your ORCID iD, you make it clear that these multiple DMPonline.be accounts are linked and belong to one and the same user, not to different users.
+
+This in turn allows you to **easily switch between your accounts** in DMPonline.be and access the DMPs or GDPR records associated with each account.
+
+    For example, if you have various accounts in DMPonline.be that are linked to your ORCID iD and you select to sign in via ORCID, you will be presented with a list of your existing accounts and can select the one with which you wish to sign in.
+
+![Multiple logins](https://github.com/DMPbelgium/Guidance/blob/master/images/multiple-login.png)
+
+If you are already signed in with one account, you can also easily switch to your other account(s) by clicking on your email address in the upper right corner and selecting “Switch user” from the menu.  
+
+#### How
+
+To link an existing account in DMPonline.be to your ORCID iD, sign in with that account, click on your user name in the upper right corner, and select “Edit profile” from the menu.
+
+On your profile page, go to the “ORCID” field and click “Create or connect your ORCID iD”. This will take you to the ORCID sign-in page.
+
+![Edit profile](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-noorcid.png)
+
+Log in on the ORCID sign-in page. Next you will see a message that your DMPonline.be account is now linked to your ORCID iD.
+
+![Edit profile ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-orcid.png)
