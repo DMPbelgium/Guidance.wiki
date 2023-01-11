@@ -3,7 +3,7 @@
 * [When to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#when-to-sign-in-via-orcid)
 * [How to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#how-to-sign-in-via-orcid)
 * [How to draft a plan when signing in via ORCID as a guest user](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#how-to-draft-a-plan-when-signing-in-via-orcid-as-a-guest-user)
-* [Linking an existing account to your ORCID iD](ttps://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#linking-an-existing-account-to-your-orcid-id)
+* [Linking an existing account to your ORCID iD](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#linking-an-existing-account-to-your-orcid-id)
 
 ---------------
 ### Two login routes in DMPonline.be
