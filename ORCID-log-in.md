@@ -3,17 +3,17 @@
 * [When to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#when-to-sign-in-via-orcid)
 * [How to sign in via ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#how-to-sign-in-via-orcid)
 * [How to draft a plan when signing in via ORCID as a guest user](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#how-to-draft-a-plan-when-signing-in-via-orcid-as-a-guest-user)
-* [Linking an existing account to your ORCID iD](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#linking-an-existing-account-to-your-orcid-id)
+* [Linking an existing account to your ORCID](https://github.com/DMPbelgium/Guidance/wiki/ORCID-log-in#linking-an-existing-account-to-your-orcid)
 
 ---------------
 ### Two login routes in DMPonline.be
 
 There are basically two different routes to sign into DMPonline.be:
 
-  - Via your institutional credentials from Ghent University (Hospital) or from another partner institution listed on the homepage
+  - Via your institutional credentials from a partner institution listed on the homepage
   - Via ORCID
 
-ORCID is a non-profit organisation that issues persistent identifiers (“Open Researcher and Contributor ID”) to individual researchers via its registry service, in order to uniquely identify them. If you have an ORCID iD, you can also use this to log into third-party applications, such as DMPonline.be.
+ORCID is a non-profit organisation that issues persistent identifiers (“Open Researcher and Contributor ID”) to individual researchers via its registry service, in order to uniquely identify them. If you have an ORCID, you can also use this to log into third-party applications, such as DMPonline.be.
 
 For more general information, also see the [ORCID webpage](https://orcid.org/).
 
@@ -52,12 +52,12 @@ Even if you are a regular user with a valid email address from a partner institu
 For example, this is the case when:
 
   - Your institution is a partner institution, but is not listed under "sign in with your institutional account" on the DMPonline.be homepage (because it does not participate in the Belnet R&E Federation). In this case, logging into DMPonline.be via ORCID is your only option.
-  - You have multiple, linked accounts in DMPonline.be. A separate user account is created in DMPonline.be for each email address used. So if you have used more than one email address to sign in (e.g. because you are affiliated with more than one partner institution, you have moved to a new institution, or because your institution has more than one/a new email domain) or if someone has shared a plan with you via a different email address than the one you currently use or have previously used to sign in, you will have multiple accounts in the tool. If your different accounts in DMPonline.be are linked to your ORCID iD, *using the ORCID login route allows you to easily switch between those accounts* to access the plans associated with each separate account.
+  - You have multiple, linked accounts in DMPonline.be. A separate user account is created in DMPonline.be for each email address used. So if you have used more than one email address to sign in (e.g. because you are affiliated with more than one partner institution, you have moved to a new institution, or because your institution has more than one/a new email domain) or if someone has shared a plan with you via a different email address than the one you currently use or have previously used to sign in, you will have multiple accounts in the tool. If your different accounts in DMPonline.be are linked to your ORCID, *using the ORCID login route allows you to easily switch between those accounts* to access the plans associated with each separate account.
 
 ---------------------------------------
 ### How to sign in via ORCID
 
-First you need an ORCID iD. If you don’t have an ORCID iD yet, go to https://orcid.org and click “Sign in/register” in the upper right corner of the page. On the ORCID sign-in page, select “Register now” and complete the registration process to create an ORCID iD and account.
+First you need an ORCID. If you don’t have an ORCID yet, go to https://orcid.org and click “Sign in/register” in the upper right corner of the page. On the ORCID sign-in page, select “Register now” and complete the registration process to create an ORCID and account.
 
 ![ORCID Login](https://github.com/DMPbelgium/Guidance/blob/master/images/orcid-signin.PNG)
 
@@ -97,17 +97,17 @@ However, there is a workaround enabling you to work on a DMP or GDPR record even
 ![share plan](https://github.com/DMPbelgium/Guidance/blob/master/images/share-plan.png)
 
 ---------------------------------------
-### Linking an existing account to your ORCID iD
+### Linking an existing account to your ORCID
 
 #### Why
 
-It is useful to link your existing account(s) in DMPonline.be to your ORCID iD, to enable the ORCID login for that account and especially if you (will) have more than one account in DMPonline.be (because you have used different email addresses to sign in, or because someone has shared a plan with you via a different email address than the one you currently use or have previously used to sign in).
+It is useful to link your existing account(s) in DMPonline.be to your ORCID, to enable the ORCID login for that account and especially if you (will) have more than one account in DMPonline.be (because you have used different email addresses to sign in, or because someone has shared a plan with you via a different email address than the one you currently use or have previously used to sign in).
 
-By linking your different accounts to your ORCID iD, you make it clear that these multiple DMPonline.be accounts are linked and belong to one and the same user, not to different users.
+By linking your different accounts to your ORCID, you make it clear that these multiple DMPonline.be accounts are linked and belong to one and the same user, not to different users.
 
 This in turn allows you to **easily switch between your accounts** in DMPonline.be and access the DMPs or GDPR records associated with each account.
 
-    For example, if you have various accounts in DMPonline.be that are linked to your ORCID iD and you select to sign in via ORCID, you will be presented with a list of your existing accounts and can select the one with which you wish to sign in.
+    For example, if you have various accounts in DMPonline.be that are linked to your ORCID and you select to sign in via ORCID, you will be presented with a list of your existing accounts and can select the one with which you wish to sign in.
 
 ![Multiple logins](https://github.com/DMPbelgium/Guidance/blob/master/images/multiple-login.png)
 
@@ -115,12 +115,12 @@ If you are already signed in with one account, you can also easily switch to you
 
 #### How
 
-To link an existing account in DMPonline.be to your ORCID iD, sign in with that account, click on your user name in the upper right corner, and select “Edit profile” from the menu.
+To link an existing account in DMPonline.be to your ORCID, sign in with that account, click on your user name in the upper right corner, and select “Edit profile” from the menu.
 
-On your profile page, go to the “ORCID” field and click “Create or connect your ORCID iD”. This will take you to the ORCID sign-in page.
+On your profile page, go to the “ORCID” field and click “Create or connect your ORCID”. This will take you to the ORCID sign-in page.
 
 ![Edit profile](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-noorcid.PNG)
 
-Log in on the ORCID sign-in page. Next you will see a message that your DMPonline.be account is now linked to your ORCID iD.
+Log in on the ORCID sign-in page. Next you will see a message that your DMPonline.be account is now linked to your ORCID.
 
 ![Edit profile ORCID](https://github.com/DMPbelgium/Guidance/blob/master/images/edit-profile-orcid.PNG)
